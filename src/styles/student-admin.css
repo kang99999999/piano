@@ -1,0 +1,107 @@
+/* =========================
+   👥 학생 관리
+========================= */
+
+.create-student-btn {
+  background: var(--primary);
+  width:100%;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 18px;
+  box-shadow: var(--shadow);
+  transition: 0.2s;
+}
+
+.create-student-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* 테이블 */
+
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 14px;
+  font-size: 14px;
+}
+
+.student-table thead {
+  background: #ffdfe9;
+}
+
+.student-table th,
+.student-table td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #e6e1da;
+}
+
+.delete-btn {
+  background: #ff6b6b;
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 14px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.delete-btn:hover {
+  background: #e05252;
+}
+
+/* 모달 */
+
+.student-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.student-modal-content {
+  background: white;
+  padding: 24px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 360px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.student-modal-content input {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 10px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+}
+
+.modal-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.modal-buttons button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+}
+
+.modal-buttons button:first-child {
+  background: var(--primary);
+  color: white;
+}
+
+.cancel-btn {
+  background: #eee;
+}

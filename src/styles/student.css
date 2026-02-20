@@ -1,0 +1,218 @@
+/* =========================
+   🎨 학생 페이지 전체
+========================= */
+
+.student-page {
+  max-width: 430px;
+  margin: 0 auto;
+  padding: 20px 16px 40px;
+}
+
+/* =========================
+   🎵 상단 헤더
+========================= */
+
+.student-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.student-title {
+  font-size: 24px;
+  font-weight: 800;
+  color: #4b4b4b;
+  margin-bottom: 6px;
+}
+
+.student-sub {
+  font-size: 15px;
+  color: #363636;
+}
+
+/* =========================
+   💬 상태 메시지
+========================= */
+
+.student-status {
+  background: white;
+  padding: 14px;
+  border-radius: 20px;
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.06);
+}
+
+/* =========================
+   🔘 버튼 영역
+========================= */
+
+.practice-row {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+
+/* 연습 버튼 */
+.practice-btn {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  border: none;
+  font-size: 17px;
+  font-weight: 700;
+  background: #f3f0e9;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+}
+
+
+/* 카드별 완료 색상 */
+.card-0 .practice-btn.done {
+  background: #ff8de3; /* 핑크 */
+  color: white;
+}
+
+.card-1 .practice-btn.done {
+  background: #4cc9f0; /* 하늘 */
+  color: white;
+}
+
+.card-2 .practice-btn.done {
+  background: #ffd166; /* 노랑 */
+  color: #333;
+}
+
+.card-3 .practice-btn.done {
+  background: #80ed99; /* 연두 */
+  color: #2f2f2f;
+}
+
+.card-4 .practice-btn.done {
+  background: #bdb2ff; /* 보라 */
+  color: white;
+}
+
+.practice-btn:hover {
+  transform: scale(1.08);
+}
+
+.practice-btn:active {
+  transform: scale(0.9);
+}
+
+.practice-btn.done {
+  background: #f2a65a;
+  color: white;
+}
+
+/* =========================
+   💾 저장 버튼
+========================= */
+
+.student-save-btn {
+  width: 100%;
+  height: 56px;
+  border-radius: 18px;
+  border: none;
+  font-size: 18px;
+  font-weight: 700;
+  margin-top: 14px;
+  background: linear-gradient(135deg, #e580a7, #ffa8c9);
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+  box-shadow: 0 8px 18px rgba(242,166,90,0.3);
+}
+
+.student-save-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* =========================
+   🚪 로그아웃
+========================= */
+
+.student-logout {
+  margin-top: 18px;
+  text-align: center;
+}
+
+.student-logout button {
+  background: none;
+  border: none;
+  font-size: 14px;
+  color: #8a8a8a;
+  cursor: pointer;
+}
+
+/* =========================
+   🎴 곡 카드 최초ver
+========================= */
+
+.song-card {
+  border-radius: 22px;
+  padding: 18px;
+  margin-bottom: 18px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+  transition: 0.2s ease;
+
+  /* 배경 설정 */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  overflow: hidden;
+}
+
+.song-card:hover {
+  transform: translateY(-3px);
+}
+
+
+
+/* 카드 위에 살짝 흰색 오버레이 */
+.song-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255,255,255,0.55);
+  backdrop-filter: blur(0px);
+  z-index: 0;
+}
+
+/* 곡 제목 */
+.song-title {
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+} 
+
+/* 카드 내부 요소는 오버레이 위로 */
+.song-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* 🎨 카드별 배경 지정 */
+.card-0 { background-image: url("/cards/card1.avif"); }
+.card-1 { background-image: url("/cards/card2.jpg"); }
+.card-2 { background-image: url("/cards/card3.jpg"); }
+.card-3 { background-image: url("/cards/card4.jpg"); }
+.card-4 { background-image: url("/cards/card5.avif"); }
+
+
+@font-face {
+  font-family: "child";
+  src: url("../assets/fonts/child.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+}
+
+.student-page {
+  font-family: "child", sans-serif;
+}

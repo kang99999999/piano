@@ -1,0 +1,120 @@
+/* =========================
+   ✏️ 숙제 부여 페이지
+========================= */
+
+.assignment-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* 제목 */
+.assignment-section h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+/* -------------------------
+   🎯 학생 선택
+-------------------------- */
+
+.admin-select {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 18px;
+  border: 1px solid #e2ddd6;
+  font-size: 15px;
+  background: #faf8f4;
+  transition: 0.2s;
+}
+
+.admin-select:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(242,166,90,0.15);
+}
+
+/* -------------------------
+   🎵 곡 입력 영역
+-------------------------- */
+
+.song-input-row {
+  display: flex;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.song-input-row input {
+  padding: 12px 14px;
+  border-radius: 16px;
+  border: 1px solid #e2ddd6;
+  font-size: 14px;
+  background: #ffffff;
+  transition: 0.2s;
+}
+
+.song-input-row input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(242,166,90,0.15);
+}
+
+/* 곡명 */
+.song-input-row input:first-child {
+  flex: 1;
+}
+
+/* 횟수 */
+.song-input-row input[type="number"] {
+  width: 60px;
+  text-align: center;
+}
+
+/* -------------------------
+   ➕ 곡 추가 버튼
+-------------------------- */
+
+.add-song-btn {
+  margin-top: 6px;
+  padding: 12px;
+  border-radius: 20px;
+  border: 1px dashed var(--primary);
+  background: #fff7eb;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+  height:60px;
+  margin-right: 5px;
+  width: 130px;
+}
+
+.add-song-btn:hover {
+  background: var(--primary-soft);
+}
+
+/* -------------------------
+   💾 저장 버튼 (강조)
+-------------------------- */
+
+.save-assignment-btn {
+  margin-top: 14px;
+  padding: 16px;
+  border-radius: 20px;
+  border: none;
+  background: var(--primary);
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  transition: 0.2s;
+  height:60px;
+  width:140px;
+}
+
+.save-assignment-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(0,0,0,0.15);
+}
+
